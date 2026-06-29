@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Roteamento de pagina unica (sempre serve o index.html)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
